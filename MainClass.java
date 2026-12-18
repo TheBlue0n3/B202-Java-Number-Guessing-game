@@ -83,7 +83,7 @@ class NumberGuessingGame extends Game {
                 continue;
             }
 
-            analyzer.printDigitAscii(guess);
+            analyzer.printDigitAscii(guess); //hey proffesor! this thing was hell i hope you like it :]
 
             if (guess == secretNumber) {
                 System.out.println("Congratulations! You guessed the correct number.");
